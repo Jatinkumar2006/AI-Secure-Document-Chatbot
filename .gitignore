@@ -1,0 +1,25 @@
+# Global Ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Online Chatbot Ignores
+online_chatbot/chatbot.db
+online_chatbot/user_data/
+
+# Offline Chatbot Heavy Models & OS
+offline_chatbot/python_portable/
+offline_chatbot/ollama.exe
+offline_chatbot/ollama_models/
+offline_chatbot/local_models/
+offline_chatbot/data/
+offline_chatbot/storage/
